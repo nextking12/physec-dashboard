@@ -1,14 +1,17 @@
 # Physical Security Dashboard
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-0ea5e9)](https://physec-dashboard.vercel.app)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A full-stack physical security operations dashboard. The current version manages security devices such as cameras, card readers, alarm panels, and motion sensors.
 
 This project is built as a portfolio-ready app with a Spring Boot API, PostgreSQL persistence, Flyway migrations, JWT authentication, role-based access control, audit logging, integration tests, and a React dashboard frontend.
 
 ## Live Demo
 
-The deployed app is linked in the repository About section.
+Try it live at **[physec-dashboard.vercel.app](https://physec-dashboard.vercel.app)** — click **Demo** on the sign-in screen to explore sample device data and audit logs without credentials.
 
-Use **Try Interactive Demo** on the sign-in screen to explore sample device data and audit logs without credentials.
+![Physical Security Dashboard preview](assets/dashboard.png)
 
 Production deployments should track `main` (full-stack backend + database).
 
